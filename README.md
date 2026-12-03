@@ -95,3 +95,20 @@ Deep in vibe-coding mode – building AI-powered developer tools at ludicrous sp
 
 
 <img width="2000" height="900" alt="image" src="https://github.com/user-attachments/assets/7122e8fd-50df-445f-aeeb-1238c8b390d4" />
+
+⚡ Technical Skills
+Frontend Development
+React Next.js Redux Jotai JavaScript TypeScript Sass Styled Components npm HTML5 Prettier TailwindCSS Vue 3 Electron Webpack Rsbuild Kotlin Gradle Java Rust
+React Next.js Redux Jotai JavaScript TypeScript Sass Styled Components npm HTML5 Prettier TailwindCSS Vue 3 Electron Webpack Rsbuild Kotlin Gradle Java Rust
+Backend Development
+NestJS Node.js Fastify Python C# MySQL Redis
+NestJS Node.js Fastify Python C# MySQL Redis
+Blockchain & Smart Contracts
+Solidity Move
+Solidity Move
+DevOps & Tools
+Ubuntu Git Docker SEO Cloudflare Vercel
+Ubuntu Git Docker SEO Cloudflare Vercel
+Development Environment
+Windows WSL MacOS NeoVim Cursor IntelliJ IDEA WebStorm RustRover
+Windows WSL MacOS NeoVim Cursor IntelliJ IDEA WebStorm RustRover
