@@ -98,19 +98,59 @@ Deep in vibe-coding mode – building AI-powered developer tools at ludicrous sp
 
 ⚡ Technical Skills
 Frontend Development
-React Next.js Redux Jotai JavaScript TypeScript Sass Styled Components npm HTML5 Prettier TailwindCSS Vue 3 Electron Webpack Rsbuild Kotlin Gradle Java Rust
-React Next.js Redux Jotai JavaScript TypeScript Sass Styled Components npm HTML5 Prettier TailwindCSS Vue 3 Electron Webpack Rsbuild Kotlin Gradle Java Rust
+<img width="59" height="20" alt="image" src="https://github.com/user-attachments/assets/2d591913-ce92-410b-85b1-32eed78ff071" />
+<img width="67" height="20" alt="image" src="https://github.com/user-attachments/assets/62bdd4f1-bab1-4e50-8a79-2cb8ca6b150f" />
+<img width="63" height="20" alt="image" src="https://github.com/user-attachments/assets/039fe347-bff5-4cda-8300-c43ac7d2fdde" />
+<img width="35" height="20" alt="image" src="https://github.com/user-attachments/assets/86f9c9d5-34e3-4e6f-98f2-bf40fde6eb60" />
+<img width="85" height="20" alt="image" src="https://github.com/user-attachments/assets/67799844-6d6e-4893-8c35-417432e2a980" />
+<img width="87" height="20" alt="image" src="https://github.com/user-attachments/assets/5e129601-9aa8-4d74-a477-8ad87e08e66c" />
+<img width="53" height="20" alt="image" src="https://github.com/user-attachments/assets/dcdbf0ca-3971-4d14-8b72-8f7a9772ed93" />
+<img width="135" height="20" alt="image" src="https://github.com/user-attachments/assets/312559d8-9b1b-426f-aebb-2d87f40b39bf" />
+<img width="53" height="20" alt="image" src="https://github.com/user-attachments/assets/85eea980-6e7f-4002-a8e4-19667587a76d" />
+<img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/309cee8f-abf0-4eac-aafa-58326c63098a" />
+<img width="69" height="20" alt="image" src="https://github.com/user-attachments/assets/dd132058-299d-497c-bfc6-5e0cafd3abc4" />
+<img width="95" height="20" alt="image" src="https://github.com/user-attachments/assets/3eef982b-a956-4913-8576-9cdf339afcdc" />
+<img width="73" height="20" alt="image" src="https://github.com/user-attachments/assets/0c7b11bf-28b8-48ab-85d3-be49763b6ed7" />
+<img width="77" height="20" alt="image" src="https://github.com/user-attachments/assets/a714b204-64a8-478c-b49f-d008075bb019" />
+<img width="69" height="20" alt="image" src="https://github.com/user-attachments/assets/eeacaf72-9d0a-4fe8-8cbe-6e3ce4eb2a44" />
+<img width="59" height="20" alt="image" src="https://github.com/user-attachments/assets/1e2afcc0-87e8-4947-beaa-ce8fded7bc13" />
+<img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/eb9c3234-9c83-4eea-904e-2b66abdb8a2b" />
+<img width="35" height="20" alt="image" src="https://github.com/user-attachments/assets/6f390cd7-5ba8-46b7-9999-07bffc1f8ddc" />
+<img width="35" height="20" alt="image" src="https://github.com/user-attachments/assets/8e80cbb5-0465-4f44-b14e-5098481359d7" />
+<img width="53" height="20" alt="image" src="https://github.com/user-attachments/assets/57943837-956d-4b40-b4d4-8a27b197d116" />
+
 Backend Development
-NestJS Node.js Fastify Python C# MySQL Redis
-NestJS Node.js Fastify Python C# MySQL Redis
+
+<img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/d3838223-a56b-450a-ae98-304b04c4197b" />
+<img width="69" height="20" alt="image" src="https://github.com/user-attachments/assets/25d33fdd-e30f-48d8-83d7-60c585d02b6a" />
+<img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/9c774b9d-fb0b-47e6-9a21-6ebae57a09f0" />
+<img width="67" height="20" alt="image" src="https://github.com/user-attachments/assets/63fd7766-0b6e-4124-9f7f-e68e9ac3ac96" />
+<img width="69" height="20" alt="image" src="https://github.com/user-attachments/assets/48ed871e-9382-481e-90d9-a3e4acc5a05f" />
+<img width="67" height="20" alt="image" src="https://github.com/user-attachments/assets/d8a13a9f-6739-4b7a-a54d-20adc6495b9c" />
+<img width="57" height="20" alt="image" src="https://github.com/user-attachments/assets/dd09e885-efbe-478b-87ac-fb581994927d" />
+
+
 Blockchain & Smart Contracts
-Solidity Move
-Solidity Move
+
+<img width="69" height="20" alt="image" src="https://github.com/user-attachments/assets/d8c2eac5-66d7-4c7b-8b00-92a2de25c5c6" />
+<img width="39" height="20" alt="image" src="https://github.com/user-attachments/assets/40c4f7f5-ccdb-478f-969a-2c12645d776d" />
+
 DevOps & Tools
-Ubuntu Git Docker SEO Cloudflare Vercel
-Ubuntu Git Docker SEO Cloudflare Vercel
+
+<img width="69" height="20" alt="image" src="https://github.com/user-attachments/assets/f0b81381-515d-4df9-b06e-563240f8d508" />
+<img width="43" height="20" alt="image" src="https://github.com/user-attachments/assets/29311a8f-1522-422f-9fcb-3069a2072fed" />
+<img width="67" height="20" alt="image" src="https://github.com/user-attachments/assets/14499f84-1479-4f2a-92c6-542f2d5f40e8" />
+<img width="51" height="20" alt="image" src="https://github.com/user-attachments/assets/8da5c0e1-ca60-4a41-a05c-83cab5b0346c" />
+<img width="83" height="20" alt="image" src="https://github.com/user-attachments/assets/cf77b772-257f-4813-ba73-bf119c6894ca" />
+<img width="63" height="20" alt="image" src="https://github.com/user-attachments/assets/6ee4cb6d-1c7d-4568-b092-b0cccec6daf6" />
+
+
+
+
+
+
 Development Environment
-Windows WSL MacOS NeoVim Cursor IntelliJ IDEA WebStorm RustRover
+
 <img width="59" height="20" alt="image" src="https://github.com/user-attachments/assets/d0a132c0-7624-4d27-bd0e-cf05b9b4c57b" />
 <img width="53" height="20" alt="image" src="https://github.com/user-attachments/assets/d4731288-b0c0-4bc9-b4f6-f410fd828ec5" />
 <img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/46de69b5-c74c-46fa-b30c-368d3aba3cf9" />
